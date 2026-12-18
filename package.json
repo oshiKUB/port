@@ -1,0 +1,15 @@
+{
+  "name": "discord-vc-keepalive",
+  "version": "1.0.0",
+  "description": "Stay in Discord voice channel 24/7",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js-selfbot-v13": "^3.1.4"
+  }
+}
